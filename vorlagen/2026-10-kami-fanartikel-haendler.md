@@ -20,9 +20,9 @@ Der Händler betreibt einen USC-Vereinsshop mit festen Bestellzeiträumen. Der V
 **Pullover und Shirts**
 
 1. Verein und Händler legen eine Bestellaktion fest, etwa drei Wochen rund um die Heimspiele.
-2. Am Stand liegt ein Anprobeset: jeder Artikel in jeder Größe. Bei der HvF wurde das wegen der großen Produktauswahl aufwendig, bei unserem kleinen Sortiment ist es gut machbar und wird mit Fabshirts abgestimmt. Der Käufer scannt einen QR-Code, bestellt und bezahlt im Shop des Händlers auf seinem Handy.
+2. Am Stand liegt ein Anprobeset: jeder Artikel in jeder Größe. Im Referenzshop einer Schule wurde das wegen der großen Produktauswahl aufwendig, bei unserem kleinen Sortiment ist es gut machbar und wird mit Fabshirts abgestimmt. Der Käufer scannt einen QR-Code, bestellt und bezahlt im Shop des Händlers auf seinem Handy.
 3. Nach Aktionsende produziert der Händler gesammelt.
-4. Der Händler liefert gebündelt an den Verein, jedes Teil mit dem Namen des Bestellers beschriftet. So läuft es heute schon bei der HvF.
+4. Der Händler liefert gebündelt an den Verein, jedes Teil mit dem Namen des Bestellers beschriftet. So läuft es heute schon im Referenzshop einer Schule.
 5. Helfer geben die Ware am nächsten oder übernächsten Spieltag aus.
 
 **Mützen direkt am Stand**
@@ -45,14 +45,14 @@ Die Kommissionsware für Mützen sollte der Steuerberater einmal kurz bestätige
 
 ## Partner: Fabshirts
 
-Kandidat ist die [FabShirts GmbH](https://fabshirts.de/), ein Textildruck- und Stickbetrieb in der Salzdahlumer Straße 196 in Braunschweig, Geschäftsführer Sebastian Schräer. Frank Ströbl hat sie empfohlen.
+Kandidat ist die [FabShirts GmbH](https://fabshirts.de/), ein Textildruck- und Stickbetrieb in der Salzdahlumer Straße 196 in Braunschweig. Empfohlen wurde sie aus dem Umfeld eines Schulshops.
 
 - Fabshirts veredelt nach eigener Angabe Vereins- und Schulbekleidung ab 20 Stück und betreibt über 300 Onlineshops für Kunden.
-- Die Hoffmann-von-Fallersleben-Schule nutzt einen solchen Shop mit zwei dreiwöchigen Verkaufsaktionen im Jahr. Preise dort: Kinder-T-Shirt 19 Euro, T-Shirts aus Bio-Baumwolle 21 Euro, Funktionsshirt 29 Euro, weitere Artikel zwischen 6 und 35 Euro, alle inklusive Mehrwertsteuer.
+- Eine Braunschweiger Schule (Referenzshop) nutzt einen solchen Shop mit zwei dreiwöchigen Verkaufsaktionen im Jahr. Preise dort: Kinder-T-Shirt 19 Euro, T-Shirts aus Bio-Baumwolle 21 Euro, Funktionsshirt 29 Euro, weitere Artikel zwischen 6 und 35 Euro, alle inklusive Mehrwertsteuer.
 - Das [Gymnasium Anna-Sophianeum](https://anna-sophianeum.de/schulshirts-weihnachtsaktion/) arbeitet nach demselben Muster: Bestellung in einem dreiwöchigen Zeitraum, Anprobetage, Lieferung vor den Ferien.
-- Die Produktionszeit liegt laut Fabshirts meist bei 7 bis 14 Werktagen nach Freigabe, im HvF-Shop sind etwa drei Wochen angegeben.
+- Die Produktionszeit liegt laut Fabshirts meist bei 7 bis 14 Werktagen nach Freigabe, im Referenzshop sind etwa drei Wochen angegeben.
 
-**Wichtig: Das HvF-Modell passt nicht eins zu eins.** Laut den Geschäftsbedingungen des HvF-Shops kommt der Kaufvertrag mit der Schule zustande, die die Ware bei Fabshirts einkauft. Bezahlt wird per Vorkasse auf ein Konto auf Schulseite, geliefert wird klassenweise durch die Schule. Fabshirts übernimmt dort nur Gestaltung, Technik und Produktion. Für den USC ist deshalb die erste Frage an Fabshirts: Kann Fabshirts selbst Verkäufer sein und die Zahlung direkt erhalten? Nach Auskunft von Frank Ströbl betreibt Fabshirts solche Shops, und die HvF plant für ihren Jubiläumsball zum 150-jährigen Bestehen einen Shop, der direkt bei Fabshirts bezahlt wird. Für den USC muss Sebastian Schräer das noch bestätigen.
+**Wichtig: Das Modell des Referenzshops passt nicht eins zu eins.** Laut den Geschäftsbedingungen des Referenzshops kommt der Kaufvertrag mit der Schule zustande, die die Ware bei Fabshirts einkauft. Bezahlt wird per Vorkasse auf ein Konto auf Schulseite, geliefert wird klassenweise durch die Schule. Fabshirts übernimmt dort nur Gestaltung, Technik und Produktion. Für den USC ist deshalb die erste Frage an Fabshirts: Kann Fabshirts selbst Verkäufer sein und die Zahlung direkt erhalten? Nach Auskunft aus dem Umfeld des Referenzshops betreibt Fabshirts solche Shops, die direkt bei Fabshirts bezahlt werden. Für den USC muss der Geschäftsführer von Fabshirts das noch bestätigen.
 
 Geht das nicht, gibt es zwei Wege: einen anderen Anbieter, der selbst verkauft, oder eine bewusste Entscheidung des Vorstands für einen kleinen Eigenverkauf mit steuerlicher Prüfung.
 
@@ -72,7 +72,7 @@ Für den Verein entstehen keine Kosten. Mitgliederdaten werden nicht verwendet, 
 ## Nächste Schritte
 
 - [ ] Deine Rückmeldung zu diesem Vorschlag
-- [ ] Gespräch mit Sebastian Schräer von Fabshirts und Angebot einholen, der Kontakt liegt über Frank Ströbl vor
+- [ ] Gespräch mit dem Geschäftsführer von Fabshirts und Angebot einholen, der Kontakt liegt vor
 - [ ] ggf. Vorstellung in der Gesamtvorstandssitzung im November
 - [ ] Startartikel und Motive mit dem Orga-Team der 1. Herren festlegen
 - [ ] erste Bestellaktion im neuen Jahr zu den Heimspielen der 1. Herren
@@ -83,4 +83,4 @@ Für den Verein entstehen keine Kosten. Mitgliederdaten werden nicht verwendet, 
 - [FabShirts, Lieferzeit](https://fabshirts.de/faq/wie-lange-dauert-die-lieferzeit/)
 - [Gymnasium Anna-Sophianeum, Schulshirt-Aktion](https://anna-sophianeum.de/schulshirts-weihnachtsaktion/)
 - [§ 64 AO, Freigrenze 50.000 Euro](https://lexetius.com/AO/64)
-- Hinweis zur HvF: E-Mails von Frank Ströbl vom 25. und 26.10.2026 sowie AGB, Impressum und Preise des HvF-Shops (hvf-bs.fabshirts24.de), eingesehen am 25.10.2026
+- Hinweis zum Referenzshop: E-Mails aus seinem Umfeld vom 25. und 26.10.2026 sowie AGB, Impressum und Preise des Referenzshops, eingesehen am 25.10.2026

@@ -17,7 +17,7 @@ Bestellt und bezahlt wird ausschließlich im Vereinsshop des Händlers. Die App 
 
 - **Ziel:** Jugendliche und Fans identifizieren sich stärker mit dem USC, und der USC wird in Braunschweig sichtbarer, etwa wenn USC-Kleidung in der Schule getragen wird.
 - **Start:** Marke USC, Volleyball zuerst, ein Stand bei den Heimspielen der 1. Herren. Ob andere Abteilungen folgen, entscheidet der Gesamtvorstand später.
-- **Händler:** Kandidat ist die FabShirts GmbH aus Braunschweig, die für Schulen wie die HvF zeitlich begrenzte Shop-Aktionen betreibt. Bei der HvF verkauft bisher die Schule. Laut Frank Ströbl betreibt Fabshirts aber auch Shops, die direkt bei Fabshirts bezahlt werden, und die HvF plant das für ihren Jubiläumsball. Für den USC muss Sebastian Schräer das bestätigen.
+- **Händler:** Kandidat ist die FabShirts GmbH aus Braunschweig, die für Schulen zeitlich begrenzte Shop-Aktionen betreibt. Im Referenzshop einer Schule verkauft bisher die Schule. Laut einer Empfehlung aus diesem Schulshop betreibt Fabshirts aber auch Shops, die direkt bei Fabshirts bezahlt werden. Für den USC muss der Geschäftsführer von Fabshirts das bestätigen.
 - **Kein Gewinnziel:** Der Gewinn bleibt beim Händler, der Verein erhebt keinen Aufschlag.
 - **Bestellen:** passiert nur im Händler-Shop. Die App leitet dorthin weiter und erfährt von Bestellungen erst über den Export nach Aktionsende.
 - **Entwicklungsansatz:** spezifikationsgetrieben mit KI-Agenten. Diese Spezifikation ist die Grundlage, die Agenten bauen und testen gegen ihre Akzeptanzkriterien.
@@ -31,7 +31,7 @@ Der Händler betreibt einen USC-Vereinsshop, verkauft, kassiert, produziert und 
 1. Verein und Händler legen eine Aktion fest, etwa drei Wochen rund um die Heimspiele.
 2. Am Stand liegt ein Anprobeset: jeder Artikel in jeder Größe. Bei unserem kleinen Sortiment ist das gut machbar, abgestimmt mit Fabshirts. Der Käufer scannt den QR-Code, bestellt und bezahlt im Händler-Shop auf seinem Handy.
 3. Nach Aktionsende produziert der Händler gesammelt, laut Fabshirts meist 7 bis 14 Werktage nach Freigabe.
-4. Der Händler liefert gebündelt an den Verein, jedes Teil mit dem Namen des Bestellers beschriftet, wie heute bei der HvF, und schickt den Bestellexport.
+4. Der Händler liefert gebündelt an den Verein, jedes Teil mit dem Namen des Bestellers beschriftet, wie heute im Referenzshop einer Schule, und schickt den Bestellexport.
 5. Die Helfer geben die Ware am nächsten oder übernächsten Spieltag aus.
 
 **Ablauf für Mützen (falls der Händler mitmacht)**
@@ -212,8 +212,8 @@ Zwei Gruppen laufen ab der ersten Funktion mit: ob die App im Verein trägt, und
 Kritischer Pfad sind das Gespräch mit Fabshirts und die Freigabe durch Kaminski. Ohne sie stehen Shop, Lieferweg und Exportformat nicht fest.
 
 - [ ] Modell mit Kaminski besprechen (Thomas)
-- [ ] Termin mit Sebastian Schräer von Fabshirts vereinbaren (sebastian@fabshirts.de), der Kontakt kam über Frank Ströbl (Thomas)
-- [ ] Kernfrage an Fabshirts: Kann Fabshirts selbst Verkäufer sein und direkt kassieren? Laut Frank Ströbl ja, die HvF plant das für ihren Jubiläumsball. Außerdem klären: Vereinsshop und Kosten, Zahlarten, gebündelte Lieferung mit Namen, CSV-Export, Aktionszeiträume, Mindestmengen, Jugendgrößen, Anprobeset in jeder Größe für den Stand (Kauf oder Leihe) (Thomas)
+- [ ] Termin mit dem Geschäftsführer von Fabshirts vereinbaren, der Kontakt kam über eine Empfehlung aus einem Schulshop (Thomas)
+- [ ] Kernfrage an Fabshirts: Kann Fabshirts selbst Verkäufer sein und direkt kassieren? Laut der Empfehlung aus dem Schulshop ja. Außerdem klären: Vereinsshop und Kosten, Zahlarten, gebündelte Lieferung mit Namen, CSV-Export, Aktionszeiträume, Mindestmengen, Jugendgrößen, Anprobeset in jeder Größe für den Stand (Kauf oder Leihe) (Thomas)
 - [ ] Kommissionsware für Mützen: mit Fabshirts und Steuerberater klären (Thomas, Kassenwart)
 - [ ] Nutzung des USC-Logos freigeben (Kaminski)
 - [ ] Gestaltung der ersten Motive und Startartikel festlegen (offen)
