@@ -3,6 +3,7 @@
 Entscheidungen mit Datum, neueste oben.
 
 ## 20.12.2026 – Eigenes Repo (Spec 01)
+- 20.12., 17:33: PR 1 von Thomas gemerged. Hinweis „Text maßgeblich im Repo, hier nur echte Beträge pflegen“ in beide Claude Docs gesetzt (E7).
 - Prüfung: Der Projektordner enthält keine Specs oder Vorlagen als Datei, und es gibt keine geplanten Läufe. Einziger starker Kandidat ist die Fanshop-App, deren Spec heute als Claude Doc vorliegt.
 - Entscheidung Thomas: Repo thomasvonvogel/usc-braunschweig, privat, gehört Thomas. Das Repo ist maßgeblich. Der Bewerbungsnachweis darf hinein. Ausgefüllte Vorlagen werden versioniert, zum Start nur die Vorlage für Kami.
 - Entscheidung Thomas: Beträge aus der Vereinskasse in Vorlagen im Repo werden durch [Betrag] ersetzt, echte Werte bleiben im Claude Doc. Die Claude Docs bekommen den Hinweis „Text maßgeblich im Repo, hier nur echte Beträge pflegen“.

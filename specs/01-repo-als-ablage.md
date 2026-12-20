@@ -1,6 +1,6 @@
 # Spec 01 – USC-Dokumente und Fanshop-App im GitHub-Repo
 
-Version 1.0 · 20.12.2026 · Status: abgestimmt (Thomas, 20.12.), in Umsetzung (erster Commit 20.12., erster PR offen)
+Version 1.0 · 20.12.2026 · Status: abgestimmt (Thomas, 20.12.), umgesetzt 20.12.2026 (PR 1 gemerged, Hinweis in den Claude Docs gesetzt); offen: Baustein Projektanweisung, Kopie im Leitstand-Repo
 
 ## Ziel
 Spec, Vorlagen und später der Code der Fanshop-App liegen versioniert in einem privaten GitHub-Repo von Thomas. Jede Änderung ist nachvollziehbar (wer, wann, was). Inhaltliche Änderungen gibt Thomas mit einem Merge frei. Muster ist Leitstand-Spec 09.
